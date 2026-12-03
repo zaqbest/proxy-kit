@@ -1,4 +1,4 @@
-#!MANAGED-CONFIG https://api.linkcube.dev/sub?target=surge&ver=4&emoji=true&tfo=true&udp=true&scv=true&filename=LinkCube&url=https%3A%2F%2Fapi-linkcube.com%2Fsubscribe%2Fzjqxmw-jmt0bpna interval=864000 strict=false
+#!MANAGED-CONFIG https://api.linkcube.dev/sub?target=surge&ver=4&emoji=true&tfo=true&udp=true&scv=true&filename=LinkCube&url=https%3A%2F%2Fapi-linkcube.org%2Fsubscribe%2Fwbdzxm-3mcan5gr interval=864000 strict=false
 
 [General]
 dns-server=119.29.29.29,223.5.5.5
@@ -721,60 +721,60 @@ hostname = *.abema.tv, *.music.163.com, *.music.126.net, *.chelaile.net.cn, *.di
 
 [Proxy]
 DIRECT = direct
-Traffic: 0 GB / 100 GB = trojan, aliyun-gz.linkcubecloud.com, 8101, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-Expire: 2026-11-14 = trojan, aliyun-gz.linkcubecloud.com, 8101, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 01 = trojan, aliyun-gz.linkcubecloud.com, 8101, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 02 = trojan, aliyun-gz.linkcubecloud.com, 8102, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 03 = trojan, aliyun-gz.linkcubecloud.com, 8103, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 04 = trojan, aliyun-gz.linkcubecloud.com, 8100, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 05 = trojan, aliyun-gz.linkcubecloud.com, 8105, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 06 = trojan, aliyun-gz.linkcubecloud.com, 8106, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 07 = trojan, aliyun-gz.linkcubecloud.com, 8107, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇭🇰 HKG 香港 08 = trojan, aliyun-gz.linkcubecloud.com, 8104, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 01 = trojan, aliyun-sh.linkcubecloud.com, 8201, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 02 = trojan, aliyun-sh.linkcubecloud.com, 8202, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 03 = trojan, aliyun-sh.linkcubecloud.com, 8203, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 04 = trojan, aliyun-sh.linkcubecloud.com, 8200, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 05 = trojan, aliyun-sh.linkcubecloud.com, 8205, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 06 = trojan, aliyun-sh.linkcubecloud.com, 8206, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 07 = trojan, aliyun-sh.linkcubecloud.com, 8207, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇯🇵 JPN 日本 08 = trojan, aliyun-sh.linkcubecloud.com, 8204, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 01 = trojan, aliyun-gz.linkcubecloud.com, 8301, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 02 = trojan, aliyun-gz.linkcubecloud.com, 8304, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 03 = trojan, aliyun-gz.linkcubecloud.com, 8305, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 04 = trojan, aliyun-gz.linkcubecloud.com, 8303, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 05 = trojan, aliyun-gz.linkcubecloud.com, 8307, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 06 = trojan, aliyun-gz.linkcubecloud.com, 8306, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 07 = trojan, aliyun-gz.linkcubecloud.com, 8300, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇸🇬 SGP 狮城 08 = trojan, aliyun-gz.linkcubecloud.com, 8302, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇨🇳 TWN 台湾 01 = trojan, aliyun-gz.linkcubecloud.com, 8400, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇨🇳 TWN 台湾 02 = trojan, aliyun-gz.linkcubecloud.com, 8401, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 01 = trojan, aliyun-sh.linkcubecloud.com, 8501, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 02 = trojan, aliyun-sh.linkcubecloud.com, 8502, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 03 = trojan, aliyun-sh.linkcubecloud.com, 8503, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 04 = trojan, aliyun-sh.linkcubecloud.com, 8500, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 05 = trojan, aliyun-sh.linkcubecloud.com, 8505, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 06 = trojan, aliyun-sh.linkcubecloud.com, 8506, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 07 = trojan, aliyun-sh.linkcubecloud.com, 8507, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇺🇸 USA 美国 08 = trojan, aliyun-sh.linkcubecloud.com, 8504, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇬🇧 GBR 英国 01 = trojan, aliyun-bj.linkcubecloud.com, 8600, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇬🇧 GBR 英国 02 = trojan, aliyun-bj.linkcubecloud.com, 8601, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇩🇪 DEU 德国 01 = trojan, aliyun-bj.linkcubecloud.com, 8602, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇩🇪 DEU 德国 02 = trojan, aliyun-bj.linkcubecloud.com, 8603, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇳🇱 NLD 荷兰 01 = trojan, aliyun-bj.linkcubecloud.com, 8604, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇳🇱 NLD 荷兰 02 = trojan, aliyun-bj.linkcubecloud.com, 8605, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇦🇷 ARG 阿根廷 01 = trojan, aliyun-sh.linkcubecloud.com, 8606, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇧🇷 BRA 巴西 01 = trojan, aliyun-sh.linkcubecloud.com, 8607, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇰🇷 KOR 韩国 01 = trojan, aliyun-sh.linkcubecloud.com, 8608, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇰🇷 KOR 韩国 02 = trojan, aliyun-sh.linkcubecloud.com, 8609, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇦🇺 AUS 澳洲 01 = trojan, aliyun-gz.linkcubecloud.com, 8610, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇮🇳 IND 印度 01 = trojan, aliyun-gz.linkcubecloud.com, 8611, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇨🇦 CAN 加拿大 01 = trojan, aliyun-sh.linkcubecloud.com, 8612, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇷🇺 RUS 俄罗斯 01 = trojan, aliyun-bj.linkcubecloud.com, 8613, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
-🇹🇷 TUR 土耳其 01 = trojan, aliyun-bj.linkcubecloud.com, 8614, password=4E555396-D08D-0D4F-9985-AB83582D23C6, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+Traffic: 0 GB / 100 GB = trojan, aliyun-gz.linkcubecloud.com, 8101, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+Expire: 2027-01-04 = trojan, aliyun-gz.linkcubecloud.com, 8101, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 01 = trojan, aliyun-gz.linkcubecloud.com, 8101, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 02 = trojan, aliyun-gz.linkcubecloud.com, 8102, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 03 = trojan, aliyun-gz.linkcubecloud.com, 8103, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 04 = trojan, aliyun-gz.linkcubecloud.com, 8100, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 05 = trojan, aliyun-gz.linkcubecloud.com, 8105, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 06 = trojan, aliyun-gz.linkcubecloud.com, 8106, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 07 = trojan, aliyun-gz.linkcubecloud.com, 8107, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇭🇰 HKG 香港 08 = trojan, aliyun-gz.linkcubecloud.com, 8104, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 01 = trojan, aliyun-sh.linkcubecloud.com, 8201, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 02 = trojan, aliyun-sh.linkcubecloud.com, 8202, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 03 = trojan, aliyun-sh.linkcubecloud.com, 8203, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 04 = trojan, aliyun-sh.linkcubecloud.com, 8200, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 05 = trojan, aliyun-sh.linkcubecloud.com, 8205, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 06 = trojan, aliyun-sh.linkcubecloud.com, 8206, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 07 = trojan, aliyun-sh.linkcubecloud.com, 8207, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇯🇵 JPN 日本 08 = trojan, aliyun-sh.linkcubecloud.com, 8204, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 01 = trojan, aliyun-gz.linkcubecloud.com, 8301, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 02 = trojan, aliyun-gz.linkcubecloud.com, 8302, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 03 = trojan, aliyun-gz.linkcubecloud.com, 8306, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 04 = trojan, aliyun-gz.linkcubecloud.com, 8303, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 05 = trojan, aliyun-gz.linkcubecloud.com, 8305, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 06 = trojan, aliyun-gz.linkcubecloud.com, 8307, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 07 = trojan, aliyun-gz.linkcubecloud.com, 8304, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇸🇬 SGP 狮城 08 = trojan, aliyun-gz.linkcubecloud.com, 8300, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇨🇳 TWN 台湾 01 = trojan, aliyun-gz.linkcubecloud.com, 8400, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇨🇳 TWN 台湾 02 = trojan, aliyun-gz.linkcubecloud.com, 8401, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 01 = trojan, aliyun-sh.linkcubecloud.com, 8501, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 02 = trojan, aliyun-sh.linkcubecloud.com, 8502, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 03 = trojan, aliyun-sh.linkcubecloud.com, 8503, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 04 = trojan, aliyun-sh.linkcubecloud.com, 8500, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 05 = trojan, aliyun-sh.linkcubecloud.com, 8505, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 06 = trojan, aliyun-sh.linkcubecloud.com, 8506, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 07 = trojan, aliyun-sh.linkcubecloud.com, 8507, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇺🇸 USA 美国 08 = trojan, aliyun-sh.linkcubecloud.com, 8504, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇬🇧 GBR 英国 01 = trojan, aliyun-bj.linkcubecloud.com, 8600, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇬🇧 GBR 英国 02 = trojan, aliyun-bj.linkcubecloud.com, 8601, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇩🇪 DEU 德国 01 = trojan, aliyun-bj.linkcubecloud.com, 8602, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇩🇪 DEU 德国 02 = trojan, aliyun-bj.linkcubecloud.com, 8603, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇳🇱 NLD 荷兰 01 = trojan, aliyun-bj.linkcubecloud.com, 8604, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇳🇱 NLD 荷兰 02 = trojan, aliyun-bj.linkcubecloud.com, 8605, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇦🇷 ARG 阿根廷 01 = trojan, aliyun-sh.linkcubecloud.com, 8606, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇧🇷 BRA 巴西 01 = trojan, aliyun-sh.linkcubecloud.com, 8607, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇰🇷 KOR 韩国 01 = trojan, aliyun-sh.linkcubecloud.com, 8608, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇰🇷 KOR 韩国 02 = trojan, aliyun-sh.linkcubecloud.com, 8609, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇦🇺 AUS 澳洲 01 = trojan, aliyun-gz.linkcubecloud.com, 8610, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇮🇳 IND 印度 01 = trojan, aliyun-gz.linkcubecloud.com, 8611, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇨🇦 CAN 加拿大 01 = trojan, aliyun-sh.linkcubecloud.com, 8612, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇷🇺 RUS 俄罗斯 01 = trojan, aliyun-bj.linkcubecloud.com, 8613, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
+🇹🇷 TUR 土耳其 01 = trojan, aliyun-bj.linkcubecloud.com, 8614, password=9CF926E4-C6A7-344C-6C76-DE91C0818DE8, sni=cos.ap-guangzhou.myqcloud.com, skip-cert-verify=true, tfo=true, udp-relay=true
 
 [Proxy Group]
-Proxies = select,HK,JP,SG,TW,US,Traffic: 0 GB / 100 GB,Expire: 2026-11-14,🇭🇰 HKG 香港 01,🇭🇰 HKG 香港 02,🇭🇰 HKG 香港 03,🇭🇰 HKG 香港 04,🇭🇰 HKG 香港 05,🇭🇰 HKG 香港 06,🇭🇰 HKG 香港 07,🇭🇰 HKG 香港 08,🇯🇵 JPN 日本 01,🇯🇵 JPN 日本 02,🇯🇵 JPN 日本 03,🇯🇵 JPN 日本 04,🇯🇵 JPN 日本 05,🇯🇵 JPN 日本 06,🇯🇵 JPN 日本 07,🇯🇵 JPN 日本 08,🇸🇬 SGP 狮城 01,🇸🇬 SGP 狮城 02,🇸🇬 SGP 狮城 03,🇸🇬 SGP 狮城 04,🇸🇬 SGP 狮城 05,🇸🇬 SGP 狮城 06,🇸🇬 SGP 狮城 07,🇸🇬 SGP 狮城 08,🇨🇳 TWN 台湾 01,🇨🇳 TWN 台湾 02,🇺🇸 USA 美国 01,🇺🇸 USA 美国 02,🇺🇸 USA 美国 03,🇺🇸 USA 美国 04,🇺🇸 USA 美国 05,🇺🇸 USA 美国 06,🇺🇸 USA 美国 07,🇺🇸 USA 美国 08,🇬🇧 GBR 英国 01,🇬🇧 GBR 英国 02,🇩🇪 DEU 德国 01,🇩🇪 DEU 德国 02,🇳🇱 NLD 荷兰 01,🇳🇱 NLD 荷兰 02,🇦🇷 ARG 阿根廷 01,🇧🇷 BRA 巴西 01,🇰🇷 KOR 韩国 01,🇰🇷 KOR 韩国 02,🇦🇺 AUS 澳洲 01,🇮🇳 IND 印度 01,🇨🇦 CAN 加拿大 01,🇷🇺 RUS 俄罗斯 01,🇹🇷 TUR 土耳其 01
+Proxies = select,HK,JP,SG,TW,US,Traffic: 0 GB / 100 GB,Expire: 2027-01-04,🇭🇰 HKG 香港 01,🇭🇰 HKG 香港 02,🇭🇰 HKG 香港 03,🇭🇰 HKG 香港 04,🇭🇰 HKG 香港 05,🇭🇰 HKG 香港 06,🇭🇰 HKG 香港 07,🇭🇰 HKG 香港 08,🇯🇵 JPN 日本 01,🇯🇵 JPN 日本 02,🇯🇵 JPN 日本 03,🇯🇵 JPN 日本 04,🇯🇵 JPN 日本 05,🇯🇵 JPN 日本 06,🇯🇵 JPN 日本 07,🇯🇵 JPN 日本 08,🇸🇬 SGP 狮城 01,🇸🇬 SGP 狮城 02,🇸🇬 SGP 狮城 03,🇸🇬 SGP 狮城 04,🇸🇬 SGP 狮城 05,🇸🇬 SGP 狮城 06,🇸🇬 SGP 狮城 07,🇸🇬 SGP 狮城 08,🇨🇳 TWN 台湾 01,🇨🇳 TWN 台湾 02,🇺🇸 USA 美国 01,🇺🇸 USA 美国 02,🇺🇸 USA 美国 03,🇺🇸 USA 美国 04,🇺🇸 USA 美国 05,🇺🇸 USA 美国 06,🇺🇸 USA 美国 07,🇺🇸 USA 美国 08,🇬🇧 GBR 英国 01,🇬🇧 GBR 英国 02,🇩🇪 DEU 德国 01,🇩🇪 DEU 德国 02,🇳🇱 NLD 荷兰 01,🇳🇱 NLD 荷兰 02,🇦🇷 ARG 阿根廷 01,🇧🇷 BRA 巴西 01,🇰🇷 KOR 韩国 01,🇰🇷 KOR 韩国 02,🇦🇺 AUS 澳洲 01,🇮🇳 IND 印度 01,🇨🇦 CAN 加拿大 01,🇷🇺 RUS 俄罗斯 01,🇹🇷 TUR 土耳其 01
 YouTube = select,Proxies,HK,JP,SG,TW,US
 Disney = select,Proxies,HK,JP,SG,TW,US
 Hbomax = select,Proxies,HK,JP,SG,TW,US
