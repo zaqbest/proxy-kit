@@ -7,6 +7,7 @@
 # 输出:
 #   Vendor/<name>-surge.conf
 #   Vendor/<name>-clash.yml
+#   Vendor/<name>-plain.txt   （无 Header 拉取，base64 自动解码）
 
 set -u
 
@@ -28,6 +29,7 @@ usage() {
 输出到 ${VENDOR_DIR}/:
   <name>-surge.conf
   <name>-clash.yml
+  <name>-plain.txt   （无 Header 拉取，base64 则解码）
 EOF
     exit "${1:-0}"
 }
@@ -80,6 +82,47 @@ fetch_format() {
     return 0
 }
 
+# 不带任何自定义 Header 拉取；若内容为 base64 则解码为明文
+# fetch_plain <url> <out>
+fetch_plain() {
+    local url="$1" out="$2"
+    local tmp dec code clean
+    tmp=$(mktemp)
+    dec="${tmp}.dec"
+
+    log "拉取 plain: ${url}"
+    if ! code=$(curl -sS -L --max-time "$TIMEOUT" -o "$tmp" -w '%{http_code}' "$url" 2>&1); then
+        rm -f "$tmp" "$dec"; err "plain: 网络错误: ${code}"; return 1
+    fi
+    if [[ "$code" != 2?? ]]; then
+        rm -f "$tmp" "$dec"; err "plain: HTTP ${code}"; return 1
+    fi
+
+    mkdir -p "$(dirname "$out")"
+    # 已是 Surge / Clash 明文则直接保存
+    if is_format "$tmp" surge || is_format "$tmp" clash; then
+        mv "$tmp" "$out"; return 0
+    fi
+
+    # 尝试 base64 解码（兼容标准与 URL-safe 字符集，自动补 '='）
+    clean=$(tr -d ' \t\r\n' < "$tmp" | tr '_-' '/+')
+    if [[ -n "$clean" && "$clean" =~ ^[A-Za-z0-9+/]+=*$ ]]; then
+        case $(( ${#clean} % 4 )) in
+            2) clean="${clean}==" ;;
+            3) clean="${clean}=" ;;
+        esac
+        if printf '%s' "$clean" | { base64 -D 2>/dev/null || base64 -d 2>/dev/null; } > "$dec" \
+           && [[ -s "$dec" ]] && ! LC_ALL=C grep -q '[^[:print:][:space:]]' "$dec"; then
+            log "plain: 检测到 base64，已解码"
+            mv "$dec" "$out"; rm -f "$tmp"; return 0
+        fi
+    fi
+
+    mv "$tmp" "$out"
+    rm -f "$dec"
+    return 0
+}
+
 HEADERS=()
 
 main() {
@@ -110,15 +153,18 @@ main() {
     VENDOR_DIR="$(cd "$VENDOR_DIR" && pwd)"
     local surge_out="${VENDOR_DIR}/${name}-surge.conf"
     local clash_out="${VENDOR_DIR}/${name}-clash.yml"
+    local plain_out="${VENDOR_DIR}/${name}-plain.txt"
     local fail=0
 
-    local surge_ok=0 clash_ok=0
+    local surge_ok=0 clash_ok=0 plain_ok=0
     fetch_format surge "$url" "$surge_out" && surge_ok=1 || fail=1
     fetch_format clash "$url" "$clash_out" && clash_ok=1 || fail=1
+    fetch_plain "$url" "$plain_out" && plain_ok=1 || fail=1
 
     echo "----------------------------------------"
     [[ $surge_ok -eq 1 ]] && echo "Surge: ${surge_out}"
     [[ $clash_ok -eq 1 ]] && echo "Clash: ${clash_out}"
+    [[ $plain_ok -eq 1 ]] && echo "Plain: ${plain_out}"
 
     if [[ $fail -ne 0 ]]; then
         err "部分格式拉取失败"
